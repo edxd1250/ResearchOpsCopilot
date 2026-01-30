@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: rocp_postgres
+    environment:
+      POSTGRES_USER: rocp
+      POSTGRES_PASSWORD: rocp_pw
+      POSTGRES_DB: rocp_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - rocp_pgdata:/var/lib/postgresql/data
+
+volumes:
+  rocp_pgdata:

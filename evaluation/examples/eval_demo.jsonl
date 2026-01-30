@@ -1,0 +1,5 @@
+{"id": "q1", "question": "What is the main research topic of this paper?", "gold_uri": "SampleData/pdfs/jmedgene00006-0070.pdf"}
+{"id": "q2", "question": "Summarize the key experimental methods used.", "gold_uri": "SampleData/pdfs/emboj00253-0169.pdf"}
+{"id": "q3", "question": "What safety precautions are emphasized?", "gold_uri": "SampleData/docs/lab-specific-safety-manual.docx"}
+{"id": "q4", "question": "What is the scope of the SOP template?", "gold_uri": "SampleData/docs/Valuable-Biological-Material-SOP-Template-FV2.docx"}
+{"id": "q5", "question": "What is the main conclusion or takeaway?", "gold_uri": "SampleData/pdfs/plntphys00637-0142.pdf"}
